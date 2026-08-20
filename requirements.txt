@@ -1,7 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
 edfio==0.4.10
 joblib==1.4.2
+lightgbm==4.7.0
 numpy==2.0.2
-pandas==2.2.2
+pandas==2.3.3
 scikit-learn==1.6.0
 scipy==1.13.1
+tabpfn==8.1.0
+torch==2.5.1+cu124
 tqdm==4.67.1
